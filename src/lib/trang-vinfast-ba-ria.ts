@@ -52,7 +52,7 @@ export const trangBaRia = {
     "Gọi HTX để hẹn lịch xem xe và lái thử theo dòng bạn quan tâm. Danh sách showroom và xưởng dịch vụ chính thức tra trên vinfastauto.com.",
     "## Liên hệ HTX Vận tải Vũng Tàu EV ở Bà Rịa",
     "- Địa chỉ: 1218 Phạm Hùng, khu phố Phước Hạnh, phường Bà Rịa, TP Hồ Chí Minh.\n- Tổng đài: 0969 99 11 77.\n- Email: htxvungtauev@gmail.com.",
-    "Để lại tên và số điện thoại ở form bên dưới hoặc trang [liên hệ](/lien-he), HTX gọi lại để hẹn giờ. HTX thuộc hệ thống EV Green ([co-ev.vn](https://co-ev.vn)) và không đại diện cho VinFast, Green SM hay Grab.",
+    "Để lại tên và số điện thoại ở form bên dưới hoặc trang [liên hệ](/lien-he), HTX gọi lại để hẹn giờ. HTX thuộc [hệ thống EV Green](https://co-ev.vn/hop-tac-xa) và không đại diện cho VinFast, Green SM hay Grab.",
     "*Thông tin cập nhật đến ngày 26/11/2026. Giá, số chỗ và quãng đường lấy từ vinfastauto.com (VF 5, Limo Green đọc ngày 26/11/2026; VF 3 đọc ngày 19/11/2026); trạm sạc lấy từ evcs.vn, đọc ngày 18/11/2026; giá sạc lấy từ vgreen.net, đọc ngày 07/11/2026.*",
   ],
 };

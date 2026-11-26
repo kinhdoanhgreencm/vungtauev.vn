@@ -76,6 +76,7 @@ export const metadata: Metadata = {
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "AutomotiveBusiness",
+  "@id": `${siteConfig.url}/#htx`,
   name: siteConfig.name,
   legalName: siteConfig.name,
   alternateName: siteConfig.alternateNames,
@@ -94,7 +95,15 @@ const jsonLd = {
     "@type": "City",
     name,
   })),
-  sameAs: socialLinks.map((s) => s.href),
+  // co-ev.vn khai báo HTX là subOrganization của EV Green; bên này khai báo chiều ngược lại
+  // để ba website nối thành một hệ thống trong dữ liệu có cấu trúc.
+  parentOrganization: {
+    "@type": "Organization",
+    "@id": "https://co-ev.vn/#to-chuc",
+    name: "Công ty Cổ phần EV Green",
+    url: "https://co-ev.vn",
+  },
+  sameAs: [...socialLinks.map((s) => s.href), "https://co-ev.vn/hop-tac-xa/van-tai-vung-tau-ev"],
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
