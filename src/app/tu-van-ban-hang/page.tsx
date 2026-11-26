@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogImages, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import LandingHeader from "@/components/LandingHeader";
 import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
@@ -6,12 +7,13 @@ import InfoSection from "@/components/InfoSection";
 import QuickRegisterForm from "@/components/QuickRegisterForm";
 import { siteConfig, socialLinks } from "@/lib/site-config";
 
-export const metadata: Metadata = {
-  title: "Tư Vấn Mua Xe Điện VinFast Trả Góp Tại Vũng Tàu",
+export const metadata: Metadata = pageMeta({
+  title: "Tư vấn mua xe điện VinFast ở Vũng Tàu",
   description:
     "Đăng ký nhận tư vấn miễn phí mua xe điện VinFast VF3, VF5, Herio Green, Limo Green tại Vũng Tàu. Hỗ trợ trả góp đến 80-85%, đăng ký biển vàng, giao xe tận nơi.",
-  alternates: { canonical: "/tu-van-ban-hang" },
-};
+  path: "/tu-van-ban-hang",
+  image: ogImages.tuVanChonXe,
+});
 
 const benefits = [
   {

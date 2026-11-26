@@ -2,6 +2,18 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/lib/site-config";
 import { posts } from "@/lib/posts";
 
+// Ngày sửa nội dung gần nhất của các trang cố định; đổi khi sửa trang đó.
+const PAGE_UPDATED: Record<string, string> = {
+  "": "2026-11-26",
+  "/vinfast-vung-tau": "2026-11-26",
+  "/vinfast-ba-ria": "2026-11-26",
+  "/mua-xe-vinfast-bien-vang-vung-tau": "2026-11-26",
+  "/tu-van-ban-hang": "2026-11-26",
+  "/dang-ky-green-sm": "2026-11-26",
+  "/cap-phu-hieu-va-vao-htx": "2026-11-26",
+  "/lien-he": "2026-11-26",
+};
+
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticRoutes: MetadataRoute.Sitemap = [
     {
@@ -11,6 +23,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${siteConfig.url}/vinfast-vung-tau`,
+      changeFrequency: "weekly",
+      priority: 1,
+    },
+    {
+      url: `${siteConfig.url}/vinfast-ba-ria`,
       changeFrequency: "weekly",
       priority: 1,
     },
@@ -53,5 +70,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.6,
   }));
 
-  return [...staticRoutes, ...postRoutes];
+  const newest = posts.map((p) => p.date).sort().at(-1);
+  const withDates = staticRoutes.map((r) => {
+    const path = r.url.slice(siteConfig.url.length);
+    const lastModified = path === "/tin-tuc" ? newest : PAGE_UPDATED[path];
+    return lastModified ? { ...r, lastModified } : r;
+  });
+
+  return [...withDates, ...postRoutes];
 }

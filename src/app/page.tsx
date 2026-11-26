@@ -186,7 +186,7 @@ export default function HomePage() {
                 <Link href={s.href}>
                   <span className="h-svc-art" aria-hidden="true">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
-                    <img src={s.img} alt="" loading="lazy" decoding="async" width={960} height={640} />
+                    <img src={s.img} alt={s.t} loading="lazy" decoding="async" width={960} height={640} />
                     <i />
                     <i />
                     <b>{String(n + 1).padStart(2, "0")}</b>

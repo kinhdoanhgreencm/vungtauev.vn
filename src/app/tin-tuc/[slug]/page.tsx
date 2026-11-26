@@ -5,6 +5,7 @@ import BreadcrumbJsonLd from "@/components/BreadcrumbJsonLd";
 import { PostBody } from "@/components/PostBody";
 import { faqOf, getPostBySlug, posts, relatedPosts } from "@/lib/posts";
 import { siteConfig } from "@/lib/site-config";
+import { pageMeta, postImage } from "@/lib/seo";
 
 export function generateStaticParams() {
   return posts.map((post) => ({ slug: post.slug }));
@@ -19,11 +20,14 @@ export async function generateMetadata({
   const post = getPostBySlug(slug);
   if (!post) return {};
 
-  return {
+  return pageMeta({
     title: post.seoTitle ?? post.title,
     description: post.seoDescription ?? post.excerpt,
-    alternates: { canonical: `/tin-tuc/${post.slug}` },
-  };
+    path: `/tin-tuc/${post.slug}`,
+    image: postImage(post),
+    type: "article",
+    publishedTime: post.date,
+  });
 }
 
 function formatDate(date: string) {
@@ -58,6 +62,7 @@ export default async function PostPage({
     author: { "@type": "Person", name: author.name, url: author.url },
     publisher: { "@type": "Organization", name: siteConfig.name },
     mainEntityOfPage: `${siteConfig.url}/tin-tuc/${post.slug}`,
+    image: `${siteConfig.url}${postImage(post)}`,
   };
 
   return (

@@ -7,6 +7,7 @@ const abs = (path: string) => `${siteConfig.url}${path}`;
 
 const PAGES = [
   ["/vinfast-vung-tau", "VinFast Vũng Tàu", "Bảng giá ô tô điện VinFast, tư vấn chọn xe và trả góp tại Vũng Tàu, Bà Rịa, Phú Mỹ."],
+  ["/vinfast-ba-ria", "VinFast Bà Rịa", "Trụ sở HTX ở phường Bà Rịa: tư vấn chọn xe VinFast, biển vàng, phù hiệu, mở app Green SM và Grab không tốn phí cho Bà Rịa, Phú Mỹ, Long Điền, Đất Đỏ, Châu Đức, Xuyên Mộc."],
   ["/mua-xe-vinfast-bien-vang-vung-tau", "Mua xe VinFast biển vàng", "Mua xe điện chạy dịch vụ, vay đến 80–85% giá trị xe, làm biển vàng kinh doanh vận tải."],
   ["/dang-ky-green-sm", "Đăng ký Green SM Partner", "Chạy Green SM qua HTX: HTX làm hồ sơ xe, đăng ký đối tác và đối soát cuốc xe theo kỳ."],
   ["/cap-phu-hieu-va-vao-htx", "Cấp phù hiệu và vào HTX", "Hồ sơ phù hiệu xe hợp đồng, biển số vàng và thủ tục gia nhập hợp tác xã."],

@@ -4,6 +4,7 @@ import { LogoLight } from "./Logo";
 
 const serviceLinks = [
   { label: "VinFast Vũng Tàu - Bảng giá", href: "/vinfast-vung-tau" },
+  { label: "VinFast Bà Rịa", href: "/vinfast-ba-ria" },
   { label: "Cấp phù hiệu xe vận tải", href: "/cap-phu-hieu-va-vao-htx" },
   { label: "Mua xe VinFast biển vàng", href: "/mua-xe-vinfast-bien-vang-vung-tau" },
   { label: "Đăng ký Green SM Partner", href: "/dang-ky-green-sm" },

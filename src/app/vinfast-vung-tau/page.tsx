@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ogImages, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import InfoSection from "@/components/InfoSection";
@@ -6,12 +7,13 @@ import RegisterPanel from "@/components/RegisterPanel";
 import Reveal from "@/components/Reveal";
 import { siteConfig } from "@/lib/site-config";
 
-export const metadata: Metadata = {
-  title: "VinFast Vũng Tàu 2026: Bảng Giá Ô Tô Điện Mới Nhất",
+export const metadata: Metadata = pageMeta({
+  title: "VinFast Vũng Tàu 2026: bảng giá xe điện, tư vấn chọn xe",
   description:
-    "Tư vấn xe điện VinFast tại Vũng Tàu: bảng giá VF3–VF9, Limo Green, lái thử tận nơi, giao xe nhanh, hỗ trợ trả góp.",
-  alternates: { canonical: "/vinfast-vung-tau" },
-};
+    "VinFast Vũng Tàu: giá VF 3, VF 5, VF 6, VF 7, VF 8, VF 9, Limo Green, tư vấn chọn xe chạy dịch vụ, lái thử, làm biển vàng và mở app Green SM, Grab.",
+  path: "/vinfast-vung-tau",
+  image: ogImages.tuVanChonXe,
+});
 
 const models = [
   "VinFast VF3",
@@ -172,7 +174,7 @@ export default function VinfastVungTauPage() {
               </p>
               <p>
                 <span className="font-semibold text-dark">Khu vực phục vụ: </span>
-                Vũng Tàu, Bà Rịa, Phú Mỹ và các khu vực lân cận.
+                Vũng Tàu, <Link href="/vinfast-ba-ria" className="text-ocean hover:underline">Bà Rịa</Link>, Phú Mỹ và các khu vực lân cận.
               </p>
               <a
                 href={`https://www.google.com/maps?q=${mapAddressQuery}`}
@@ -243,6 +245,18 @@ export default function VinfastVungTauPage() {
               Phú Mỹ, Bà Rịa và các phường lân cận - cùng thuộc địa bàn Thành
               phố Hồ Chí Minh sau sáp nhập hành chính.
             </p>
+            <Link
+              href="/vinfast-ba-ria"
+              className="mt-3 inline-block text-sm font-semibold text-ocean hover:underline"
+            >
+              Xem trang VinFast Bà Rịa: trụ sở, biển vàng, mở app →
+            </Link>
+            <Link
+              href="/tin-tuc/vinfast-phu-my-ba-ria-vung-tau"
+              className="mt-1 block text-sm font-semibold text-ocean hover:underline"
+            >
+              VinFast Phú Mỹ: chọn xe và chỗ sạc trên quốc lộ 51 →
+            </Link>
           </div>
         </Reveal>
       </section>

@@ -62,7 +62,7 @@ export default function Hero() {
             {DETAILS.map((d, i) => (
               <li key={d.src} style={{ "--i": i } as React.CSSProperties}>
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={d.src} alt="" width={900} height={1117} />
+                <img src={d.src} alt={`VinFast Limo Green: ${d.label}`} width={900} height={1117} />
                 <span>{d.label}</span>
               </li>
             ))}

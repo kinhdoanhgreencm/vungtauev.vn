@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
+import { ogImages, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import InfoSection from "@/components/InfoSection";
 import RegisterPanel from "@/components/RegisterPanel";
 
-export const metadata: Metadata = {
-  title: "Mua Xe VinFast Biển Vàng Tại Vũng Tàu | Trả Góp 80-85%",
+export const metadata: Metadata = pageMeta({
+  title: "Mua xe VinFast biển vàng ở Vũng Tàu, Bà Rịa",
   description:
     "Báo giá xe VinFast VF3, VF5, VF e34 biển vàng chạy dịch vụ tại Vũng Tàu. Hỗ trợ vay trả góp, thủ tục lăn bánh nhanh gọn cùng HTX Vận Tải Vũng Tàu EV.",
-  alternates: { canonical: "/mua-xe-vinfast-bien-vang-vung-tau" },
-};
+  path: "/mua-xe-vinfast-bien-vang-vung-tau",
+  image: ogImages.bienVang,
+});
 
 const items = [
   {

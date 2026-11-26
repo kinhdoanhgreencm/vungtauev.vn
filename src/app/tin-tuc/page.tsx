@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
+import { ogImages, pageMeta } from "@/lib/seo";
 import Link from "next/link";
 import PageHero from "@/components/PageHero";
 import Reveal from "@/components/Reveal";
 import { posts } from "@/lib/posts";
 
-export const metadata: Metadata = {
-  title: "Tin Tức Xe Điện & Kinh Nghiệm Chạy Dịch Vụ Tại Vũng Tàu",
+export const metadata: Metadata = pageMeta({
+  title: "Tin tức xe điện và chạy dịch vụ ở Vũng Tàu",
   description:
     "Cập nhật tin tức trạm sạc, kinh nghiệm chạy taxi điện, so sánh chi phí xe xăng và xe điện chạy dịch vụ tại Vũng Tàu.",
-  alternates: { canonical: "/tin-tuc" },
-};
+  path: "/tin-tuc",
+  image: ogImages.doiXe,
+});
 
 function formatDate(date: string) {
   return new Date(date).toLocaleDateString("vi-VN", {

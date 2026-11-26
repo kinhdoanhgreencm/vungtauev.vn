@@ -1,15 +1,17 @@
 import type { Metadata } from "next";
+import { ogImages, pageMeta } from "@/lib/seo";
 import PageHero from "@/components/PageHero";
 import ContactForm from "@/components/ContactForm";
 import Reveal from "@/components/Reveal";
 import { siteConfig } from "@/lib/site-config";
 
-export const metadata: Metadata = {
+export const metadata: Metadata = pageMeta({
   title: "Liên Hệ HTX Vận Tải Vũng Tàu EV",
   description:
     "Liên hệ HTX Vận Tải Vũng Tàu EV để được tư vấn cấp phù hiệu, mua xe VinFast biển vàng và đăng ký đối tác Green SM Partner.",
-  alternates: { canonical: "/lien-he" },
-};
+  path: "/lien-he",
+  image: ogImages.macDinh,
+});
 
 const contactInfo = [
   {

@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
   title: {
     default:
-      "Hợp Tác Xã Vận Tải Vũng Tàu EV | Cấp Phù Hiệu - Green SM Partner",
+      "Hợp Tác Xã Vận Tải Vũng Tàu EV | Phù Hiệu, Green SM",
     template: `%s | ${siteConfig.shortName}`,
   },
   description:
@@ -30,6 +30,10 @@ export const metadata: Metadata = {
     "cấp phù hiệu xe vận tải",
   ],
   alternates: { canonical: "/" },
+  // Mã xác minh Google Search Console (thẻ meta). Đặt GOOGLE_SITE_VERIFICATION trên Vercel rồi build lại.
+  ...(process.env.GOOGLE_SITE_VERIFICATION
+    ? { verification: { google: process.env.GOOGLE_SITE_VERIFICATION } }
+    : {}),
   manifest: "/site.webmanifest",
   icons: {
     icon: [
