@@ -66,9 +66,9 @@ const faqs = [
       "Từ 1/7/2025, khu vực Vũng Tàu đã sáp nhập vào Thành phố Hồ Chí Minh, tỉnh Bà Rịa - Vũng Tàu không còn là đơn vị hành chính độc lập. Khu vực này vẫn là địa bàn hoạt động trọng điểm của HTX Vận Tải Vũng Tàu EV.",
   },
   {
-    question: "Mua xe điện VinFast tại Vũng Tàu có được hỗ trợ trả góp không?",
+    question: "Mua xe VinFast ở Vũng Tàu để chạy dịch vụ thì hợp tác xã lo những gì?",
     answer:
-      "Có. HTX hỗ trợ hồ sơ vay trả góp lên đến 80-85% giá trị xe, thủ tục nhanh gọn cho cả khách mua để chạy dịch vụ và mua để sử dụng cá nhân.",
+      "Hợp tác xã lo hồ sơ đăng ký biển vàng kinh doanh vận tải, phù hiệu xe hợp đồng và mở app Green SM Partner, Grab cho xe. Phí đăng ký app miễn phí. Xe đang biển trắng thì hợp tác xã hỗ trợ đổi sang biển vàng.",
   },
   {
     question: "Có thể đặt lịch lái thử xe VinFast tại Vũng Tàu không?",
@@ -104,7 +104,7 @@ export default function VinfastVungTauPage() {
         eyebrow="VinFast Vũng Tàu"
         crumb={{ name: "VinFast Vũng Tàu", path: "/vinfast-vung-tau" }}
         title="VinFast Vũng Tàu - Bảng Giá Xe Điện & Tư Vấn Mua Xe 2026"
-        description="Tư vấn ô tô điện VinFast tại khu vực Vũng Tàu (TP.HCM): bảng giá VF3-VF9, Limo Green, đặt lịch lái thử, giao xe tận nơi, hỗ trợ trả góp."
+        description="Tư vấn ô tô điện VinFast tại khu vực Vũng Tàu (TP.HCM): bảng giá VF3-VF9, Limo Green, đặt lịch lái thử, giao xe tận nơi, làm biển vàng chạy dịch vụ."
       />
 
       <section id="bang-gia" className="wrap py-14">
@@ -208,27 +208,28 @@ export default function VinfastVungTauPage() {
         />
       </div>
 
-      <section id="tra-gop" className="wrap py-14">
+      <section id="bien-vang" className="wrap py-14">
         <Reveal>
           <h2 className="text-[clamp(1.3rem,2.4vw,1.6rem)] font-semibold text-navy">
-            Hỗ trợ trả góp mua xe điện VinFast
+            Mua xe VinFast biển vàng để chạy dịch vụ
           </h2>
           <p className="mt-3 max-w-3xl text-slate-600">
-            HTX Vận Tải Vũng Tàu EV hỗ trợ hồ sơ vay ngân hàng lên đến 80-85%
-            giá trị xe, lãi suất ưu đãi, giải ngân nhanh - áp dụng cho cả xe
-            mua sử dụng cá nhân và xe đăng ký biển vàng chạy dịch vụ.
+            Xe mua để chạy Green SM Partner hay Grab cần biển vàng và phù hiệu.
+            HTX Vận Tải Vũng Tàu EV làm hai việc này cho xe mới; xe đang biển
+            trắng thì được hỗ trợ đổi sang biển vàng. Sau đó hợp tác xã mở app
+            cho tài xế, phí đăng ký app miễn phí.
           </p>
           <Link
             href="/mua-xe-vinfast-bien-vang-vung-tau"
             className="mt-4 inline-block font-semibold text-ocean hover:underline"
           >
-            Xem chi tiết trả góp xe biển vàng chạy dịch vụ →
+            Xem xe VinFast biển vàng chạy dịch vụ →
           </Link>
           <Link
             href="/tu-van-ban-hang"
             className="mt-2 block font-semibold text-ocean hover:underline"
           >
-            Đăng ký tư vấn mua xe VinFast trả góp →
+            Đăng ký tư vấn mua xe VinFast →
           </Link>
         </Reveal>
       </section>

@@ -8,7 +8,7 @@ import RegisterPanel from "@/components/RegisterPanel";
 export const metadata: Metadata = pageMeta({
   title: "Mua xe VinFast biển vàng ở Vũng Tàu, Bà Rịa",
   description:
-    "Báo giá xe VinFast VF3, VF5, VF e34 biển vàng chạy dịch vụ tại Vũng Tàu. Hỗ trợ vay trả góp, thủ tục lăn bánh nhanh gọn cùng HTX Vận Tải Vũng Tàu EV.",
+    "Báo giá xe VinFast VF3, VF5, VF e34 biển vàng chạy dịch vụ tại Vũng Tàu. Làm biển vàng, phù hiệu và mở app Green SM Partner cùng HTX Vận Tải Vũng Tàu EV.",
   path: "/mua-xe-vinfast-bien-vang-vung-tau",
   image: ogImages.bienVang,
 });
@@ -19,8 +19,8 @@ const items = [
     body: "Cập nhật bảng giá lăn bánh VF5 biển vàng mới nhất, kèm ưu đãi dành riêng cho tài xế chạy dịch vụ, taxi công nghệ.",
   },
   {
-    heading: "Vay mua xe VF3 chạy dịch vụ",
-    body: "Hỗ trợ hồ sơ vay ngân hàng lên đến 80-85% giá trị xe, lãi suất ưu đãi, giải ngân nhanh cho tài xế chạy Green SM, Grab.",
+    heading: "Mở app Green SM Partner, Grab",
+    body: "Xe biển vàng vào hợp tác xã được mở app Green SM Partner và Grab. Phí đăng ký app miễn phí.",
   },
   {
     heading: "Thủ tục lăn bánh xe điện biển vàng",
@@ -39,7 +39,7 @@ export default function VinfastPage() {
         eyebrow="Đại lý ủy quyền VinFast"
         crumb={{ name: "Mua xe VinFast biển vàng", path: "/mua-xe-vinfast-bien-vang-vung-tau" }}
         title="Mua Xe VinFast Biển Vàng Tại Vũng Tàu"
-        description="Trả góp linh hoạt, thủ tục nhanh gọn - đồng hành cùng tài xế chuyển đổi sang xe điện chạy dịch vụ."
+        description="Hợp tác xã lo biển vàng, phù hiệu và mở app cho xe điện VinFast chạy dịch vụ ở Vũng Tàu."
         />
       <InfoSection title="Thông tin cần biết" items={items} />
       <div className="mx-auto max-w-3xl px-4 text-center sm:px-6 lg:px-8">
@@ -53,7 +53,7 @@ export default function VinfastPage() {
           href="/tu-van-ban-hang"
           className="mt-2 block text-sm font-semibold text-ocean hover:underline"
         >
-          Đăng ký tư vấn mua xe trả góp →
+          Đăng ký tư vấn mua xe →
         </Link>
       </div>
       <section className="h-sec ">

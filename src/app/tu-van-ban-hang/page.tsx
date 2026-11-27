@@ -10,15 +10,15 @@ import { siteConfig, socialLinks } from "@/lib/site-config";
 export const metadata: Metadata = pageMeta({
   title: "Tư vấn mua xe điện VinFast ở Vũng Tàu",
   description:
-    "Đăng ký nhận tư vấn miễn phí mua xe điện VinFast VF3, VF5, Herio Green, Limo Green tại Vũng Tàu. Hỗ trợ trả góp đến 80-85%, đăng ký biển vàng, giao xe tận nơi.",
+    "Đăng ký nhận tư vấn miễn phí mua xe điện VinFast VF3, VF5, Herio Green, Limo Green tại Vũng Tàu. Đăng ký biển vàng, làm phù hiệu và mở app Green SM Partner cùng hợp tác xã.",
   path: "/tu-van-ban-hang",
   image: ogImages.tuVanChonXe,
 });
 
 const benefits = [
   {
-    heading: "Trả góp đến 80-85%",
-    body: "Hỗ trợ vay trả góp linh hoạt, thủ tục nhanh gọn, tỷ lệ vay cao.",
+    heading: "Mở app Green SM Partner",
+    body: "Xe vào hợp tác xã được mở app Green SM Partner và Grab, phí đăng ký app miễn phí.",
   },
   {
     heading: "Đăng ký biển vàng",
@@ -43,18 +43,6 @@ const models = [
 
 const testimonials = [
   {
-    name: "Anh Minh Tuấn",
-    role: "Tài xế Green SM · VF5",
-    quote:
-      "Nhờ HTX Vũng Tàu EV hỗ trợ hồ sơ trả góp, tôi nhận xe VF5 nhanh hơn dự kiến, thủ tục biển vàng cũng được lo trọn gói.",
-  },
-  {
-    name: "Chị Thu Hà",
-    role: "Chủ hộ kinh doanh · VF3",
-    quote:
-      "Tư vấn nhiệt tình, giải thích rõ ràng các gói vay nên tôi yên tâm chọn VF3 chạy dịch vụ trong khu vực.",
-  },
-  {
     name: "Anh Quốc Bảo",
     role: "Tài xế dịch vụ · Herio Green",
     quote:
@@ -71,7 +59,7 @@ export default function TuVanBanHangPage() {
       <BreadcrumbJsonLd
         items={[
           { name: "Trang chủ", path: "/" },
-          { name: "Tư vấn mua xe trả góp", path: "/tu-van-ban-hang" },
+          { name: "Tư vấn mua xe VinFast", path: "/tu-van-ban-hang" },
         ]}
       />
 
@@ -87,20 +75,17 @@ export default function TuVanBanHangPage() {
               <span aria-hidden="true" className="mx-2 text-slate-400">
                 /
               </span>
-              <span className="text-navy">Tư vấn mua xe trả góp</span>
+              <span className="text-navy">Tư vấn mua xe VinFast</span>
             </nav>
             <span className="inline-block rounded-full bg-tint-strong px-3 py-0.5 text-xs font-semibold text-ocean-deep">
               HTX Vũng Tàu EV &bull; Đại lý xe điện VinFast
             </span>
             <h1 className="mt-4 max-w-xl text-[clamp(1.75rem,3.6vw,2.25rem)] font-semibold leading-[1.15] text-navy">
-              Tư vấn mua xe điện VinFast trả góp tại Vũng Tàu
+              Tư vấn mua xe điện VinFast chạy dịch vụ tại Vũng Tàu
             </h1>
             <p className="mt-4 max-w-lg text-base text-steel">
-              Tư vấn miễn phí, hỗ trợ trả góp đến 80&ndash;85% giá trị xe và đăng ký biển vàng kinh doanh vận tải &mdash; nhanh gọn, minh bạch.
+              Tư vấn chọn xe miễn phí. Hợp tác xã lo hồ sơ biển vàng kinh doanh vận tải, phù hiệu và mở app Green SM Partner cho xe mới.
             </p>
-            <div className="mt-5 inline-flex w-fit items-center gap-2 rounded-lg border border-dashed border-ocean/50 bg-white px-4 py-2 text-sm font-semibold text-ocean-deep">
-              Ưu đãi tháng này: [CẬP NHẬT ƯU ĐÃI]
-            </div>
             <div className="mt-6">
               <a
                 href={`tel:${phoneDigits}`}
@@ -122,7 +107,7 @@ export default function TuVanBanHangPage() {
         <div className="mx-auto grid max-w-7xl gap-4 px-4 py-6 sm:grid-cols-3 sm:px-6 lg:px-8">
           {[
             "Đại lý chính thức tại Vũng Tàu",
-            "Hỗ trợ trả góp đến 80-85%",
+            "Lo hồ sơ biển vàng, phù hiệu",
             "Tư vấn tận tâm - Giao xe tận nơi",
           ].map((text) => (
             <div key={text} className="flex items-center gap-2 text-sm font-semibold text-dark">

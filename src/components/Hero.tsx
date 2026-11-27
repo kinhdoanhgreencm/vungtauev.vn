@@ -87,7 +87,7 @@ export default function Hero() {
         </p>
         <span className="hs-rule" aria-hidden="true" />
         <p className="hs-desc">
-          MPV điện 7 chỗ cho tài xế dịch vụ. Mua xe biển vàng, hỗ trợ trả góp và làm đủ hồ sơ phù hiệu cùng HTX
+          MPV điện 7 chỗ cho tài xế dịch vụ. Mua xe biển vàng và làm đủ hồ sơ phù hiệu cùng HTX
           Vũng Tàu EV.
         </p>
       </div>

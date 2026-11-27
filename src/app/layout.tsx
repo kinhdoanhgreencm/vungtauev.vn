@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     siteName: siteConfig.name,
     title: "Hợp Tác Xã Vận Tải Vũng Tàu EV",
     description:
-      "Cấp phù hiệu xe hợp đồng, mua xe VinFast biển vàng trả góp và đăng ký đối tác Green SM Partner tại Bà Rịa - Vũng Tàu.",
+      "Cấp phù hiệu xe hợp đồng, mua xe VinFast biển vàng và đăng ký đối tác Green SM Partner tại Bà Rịa - Vũng Tàu.",
     images: [
       {
         url: "/bang-hieu-vungtau-ev.jpg",
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Hợp Tác Xã Vận Tải Vũng Tàu EV",
     description:
-      "Cấp phù hiệu xe hợp đồng, mua xe VinFast biển vàng trả góp và đăng ký đối tác Green SM Partner tại Bà Rịa - Vũng Tàu.",
+      "Cấp phù hiệu xe hợp đồng, mua xe VinFast biển vàng và đăng ký đối tác Green SM Partner tại Bà Rịa - Vũng Tàu.",
     images: ["/bang-hieu-vungtau-ev.jpg"],
   },
 };

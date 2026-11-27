@@ -27,7 +27,7 @@ const SERVICES = [
   },
   {
     t: "Mua xe VinFast biển vàng",
-    d: "Hỗ trợ hồ sơ vay 80-85% giá trị xe, thủ tục lăn bánh biển vàng.",
+    d: "Làm thủ tục lăn bánh biển vàng, phù hiệu, mở app cho xe chạy dịch vụ.",
     href: "/mua-xe-vinfast-bien-vang-vung-tau",
     img: "/images/dich-vu/ho-so-bien-so-vang.webp",
   },
@@ -270,7 +270,7 @@ export default function HomePage() {
               <p className="h-eyebrow">Dành cho tài xế</p>
               <h2 id="dang-ky">Muốn chạy xe điện biển vàng?</h2>
               <p>
-                Để lại số điện thoại, HTX gọi lại tư vấn chọn xe, trả góp và hồ sơ phù hiệu. Hoặc gọi thẳng tổng đài{" "}
+                Để lại số điện thoại, HTX gọi lại tư vấn chọn xe và hồ sơ phù hiệu. Hoặc gọi thẳng tổng đài{" "}
                 {siteConfig.hotline}.
               </p>
             </div>
